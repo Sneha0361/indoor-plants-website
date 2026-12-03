@@ -86,3 +86,9 @@ nav a:hover {
     outline: 3px solid #0066cc;
     outline-offset: 2px;
 }
+
+video {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+}
