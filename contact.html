@@ -1,0 +1,132 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Survey</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Indoor Plants</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="lavender.html">Lavender</a>
+            <a href="peace-lily.html">Peace Lily</a>
+            <a href="snake-plant.html">Snake Plant</a>
+            <a href="contact.html">Plant Survey</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Plant Survey</h2>
+
+        <form action="https://webhook.site/db89a829-ff08-409b-88f5-5a3f2e0e3600" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <br><br>
+
+            <label for="zipcode">ZIP Code:</label>
+            <input type="text" id="zipcode" name="zipcode" pattern="[0-9]{5}" title="Enter a 5-digit ZIP code">
+
+            <br><br>
+
+            <label for="plant">Favorite Plant:</label>
+            <select id="plant" name="plant" required>
+                <option value="">Choose a plant</option>
+                <option value="lavender">Lavender</option>
+                <option value="peace-lily">Peace Lily</option>
+                <option value="snake-plant">Snake Plant</option>
+                <option value="other">Other</option>
+            </select>
+
+            <br><br>
+
+            <fieldset>
+                <legend>Do you have indoor plants?</legend>
+
+                <input type="radio" id="yes" name="plants" value="yes">
+                <label for="yes">Yes</label>
+
+                <input type="radio" id="no" name="plants" value="no">
+                <label for="no">No</label>
+            </fieldset>
+
+            <br><br>
+
+            <label for="comments">Comments:</label>
+            <br>
+            <textarea id="comments" name="comments" rows="5" cols="30"></textarea>
+
+            <br><br>
+
+            <label for="date">Survey Date:</label>
+            <input type="date" id="date" name="date">
+
+            <br><br>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age">
+
+            <br><br>
+
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </form>
+
+        <h2>Plant Quiz</h2>
+
+        <p id="question"></p>
+
+        <label for="answer">Choose your answer:</label>
+        <select id="answer">
+            <option value="">Choose a plant</option>
+            <option value="Lavender">Lavender</option>
+            <option value="Peace Lily">Peace Lily</option>
+            <option value="Snake Plant">Snake Plant</option>
+        </select>
+
+        <br><br>
+
+        <button type="button" id="check">Check Answer</button>
+        <button type="button" id="restart">Restart Quiz</button>
+
+        <p id="result"></p>
+        <p id="score"></p>
+
+        <h2>Plant Video</h2>
+
+        <video controls>
+            <source src="media/plant-video.mp4" type="video/mp4">
+        </video>
+
+        <h2>Plant Audio</h2>
+
+        <audio controls>
+            <source src="media/plant-audio.mp3" type="audio/mpeg">
+        </audio>
+
+        <br><br>
+
+        <!-- This image is decorative because it is only used as a visual divider. -->
+        <img src="images/Decorative-plant.jpg" alt="" width="400" height="300">
+
+    </main>
+
+    <footer>
+        <p>Sneha Kharal</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
